@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="Persistance/Persistance.csproj" Id="7c8fbc55-c8bd-4bec-8653-67fe7ebc6c8f" />
+  <Project Path="Presentation/Presentation.csproj" />
+</Solution>
